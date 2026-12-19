@@ -1,0 +1,16 @@
+# Python / Backend
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+backend/.env
+.env
+
+# Frontend / Node
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+.DS_Store
+*.log
